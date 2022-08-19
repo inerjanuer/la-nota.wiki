@@ -1,1 +1,2 @@
-Welcome to the la-nota wiki!
+Configuracion inicial del la nota
+
